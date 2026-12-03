@@ -24,25 +24,14 @@
       }
     },
     {
-      "id": 003,
+      "id": 005,
       "type": "event",
-      "date": "2026-11-27",
-      "ends": "2026-11-29",
-      "title": { "es": "Fin de semana x1.2!", "en": "x1.2 Weekend!" },
+      "date": "2026-12-04",
+      "ends": "2026-12-06",
+      "title": { "es": "Fin de semana x1.3!", "en": "x1.3 Weekend!" },
       "body": {
-        "es": "Durante el fin de semana, obtén 20% más de créditos!",
-        "en": "You can obtain 20% more credits this weekend!"
-      }
-    },
-    {
-      "id": 004,
-      "type": "event",
-      "date": "2026-11-28",
-      "ends": "2026-11-29",
-      "title": { "es": "¡Reto de fin de semana!", "en": "Weekend Challenge!" },
-      "body": {
-        "es": "¡No pierdas la oportunidad de ganar hasta 500 de créditos en el reto de fin de semana!",
-        "en": "Don't miss the opportunity to claim up to 500 credits in the weekend challenge!"
+        "es": "Durante el fin de semana, obtén 30% más de créditos!",
+        "en": "You can obtain 30% more credits this weekend!"
       }
     }
   ]
