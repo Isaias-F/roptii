@@ -3,7 +3,7 @@
   "store_url": "",
   "items": [
     {
-      "id": 001,
+      "id": 1,
       "type": "update",
       "date": "2026-11-18",
       "title": { "es": "Bienvenido a Synchrova", "en": "Welcome to Synchrova" },
@@ -13,7 +13,7 @@
       }
     },
     {
-      "id": 002,
+      "id": 2,
       "type": "event",
       "date": "2026-11-27",
       "ends": "2026-12-07",
@@ -24,7 +24,7 @@
       }
     },
     {
-      "id": 005,
+      "id": 5,
       "type": "event",
       "date": "2026-12-04",
       "ends": "2026-12-06",
@@ -32,9 +32,10 @@
       "body": {
         "es": "Durante el fin de semana, obtén 30% más de créditos!",
         "en": "You can obtain 30% more credits this weekend!"
-      },
-      {
-      "id": 006,
+      }
+    },
+    {
+      "id": 6,
       "type": "event",
       "date": "2026-12-05",
       "ends": "2026-12-06",
