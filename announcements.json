@@ -32,6 +32,16 @@
       "body": {
         "es": "Durante el fin de semana, obtén 30% más de créditos!",
         "en": "You can obtain 30% more credits this weekend!"
+      },
+      {
+      "id": 006,
+      "type": "event",
+      "date": "2026-12-05",
+      "ends": "2026-12-06",
+      "title": { "es": "Reto de fin de semana", "en": "Weekend challenge" },
+      "body": {
+        "es": "Obtén hasta 470 créditos en el reto semanal!",
+        "en": "You can obtain up to 470 credits in the next challenge!"
       }
     }
   ]
