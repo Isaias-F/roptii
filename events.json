@@ -5,7 +5,7 @@
       "type": "challenge",
       "map_id": "synchrova_hikari_normal",
       "start": "2026-12-05T06:00:00Z",
-      "end": "2026-11-07T06:00:00Z",
+      "end": "2026-12-07T06:00:00Z",
       "normal_rewards": "owned_only",
       "attempt_limit": 5,
       "title": { "es": "Reto de fin de semana", "en": "Weekend challenge" },
