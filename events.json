@@ -15,8 +15,8 @@
       },
       "objectives": [
         { "id": "complete", "type": "complete", "reward": 100, "text": {"es": "Completa el mapa","en": "Complete the map" } },
-        { "id": "combo", "type": "max_combo", "value": 100, "reward": 100, "text": {"es": "Acumula combo x200", "en": "Obtain x200 combo"} },
-        { "id": "grade", "type": "grade", "value": "S", "reward": 150, "text": {"es": "Obtén grado S o superior", "en": "Obtain S grade or higher"} },
+        { "id": "combo", "type": "max_combo", "value": 200, "reward": 100, "text": {"es": "Acumula combo x200", "en": "Obtain x200 combo"} },
+        { "id": "grade", "type": "grade", "value": "A", "reward": 70, "text": {"es": "Obtén grado A o superior", "en": "Obtain A grade or higher"} },
         { "id": "fc", "type": "full_combo", "reward": 200, "text": {"es": "Consigue Full Combo", "en": "Get a Full Combo"} }
       ]
     },
