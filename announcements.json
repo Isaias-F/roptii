@@ -1,6 +1,6 @@
 {
-  "latest_version": "0.2.0",
-  "store_url": "",
+  "latest_version": "0.3.0",
+  "store_url": "https://www.google.com/",
   "items": [
     {
       "id": 1,
@@ -44,6 +44,16 @@
         "es": "Obtén hasta 470 créditos en el reto semanal!",
         "en": "You can obtain up to 470 credits in the next challenge!"
       }
-    }
+    },
+    {
+      "id": 7,
+      "type": "update",
+      "date": "2026-12-30",
+      "title": { "es": "Nueva versión 0.3.0!", "en": "New version available!" },
+      "body": {
+        "es": "- Se han agregado nuevos efectos visuales\n- Se han corregido pequeños errores\n- ¡Se han agregado nuevos items en la tienda!",
+        "en": "- New visual FX added\n- Fixed some errors\n- New items added to the shop!"
+      }
+    },
   ]
 }
