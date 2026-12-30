@@ -24,10 +24,10 @@
       }
     },
     {
-      "id": 5,
+      "id": 8,
       "type": "event",
-      "date": "2026-12-04",
-      "ends": "2026-12-06",
+      "date": "2027-01-01",
+      "ends": "2027-01-03",
       "title": { "es": "Fin de semana x1.3!", "en": "x1.3 Weekend!" },
       "body": {
         "es": "Durante el fin de semana, obtén 30% más de créditos!",
